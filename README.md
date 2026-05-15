@@ -32,4 +32,4 @@ python build_player_ev_board.py
 
 ## Notes
 
-Generated files in `data/`, model artifacts, cache files, and local secrets are ignored by git. Rebuild them locally with the scripts above.
+Generated files in `data/`, cache files, and local secrets are ignored by git. Rebuild them locally with the scripts above.
